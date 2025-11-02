@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+   <entry key="CORE_URL">http://172.16.19.30:9090/nbkmobilecore/commonrouter.action</entry>
+    <entry key="SELF_URL">http://172.16.19.30:9090/nbkmobilecore/commonrouter/selfregdirect.action</entry>
+    <entry key="FIN_URL">http://172.16.19.30:9090/nbkmobilecore/commonrouter/financialtransaction.action</entry>
+    <entry key="AES_KEY">AeH6GrLRGK2SBtNiziAdl+Z9HK+98qChhGuCaLZ7O5M</entry>
+    
+      
+    <entry key="WEEKLY_FREQUENCY_CODE">92</entry>
+    <entry key="DAILY_FREQUENCY_CODE">89</entry>
+    <entry key="MONTHLY_FREQUENCY_CODE">91</entry>
+    <entry key="PERTXN_FREQUENCY_CODE">90</entry>
+ 	<entry key="START_WEEK_SUNDAY">YES</entry>
+
+</properties>
+
+			
+
+			

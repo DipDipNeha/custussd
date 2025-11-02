@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UBN_INFORMATIOR_INFO>
+	<ServiceUserName>yu1/OwTC/Yt4cZ1zWDb+mA==</ServiceUserName>
+	<ServicePassword>yu1/OwTC/YsKblEGZoHZaQ==</ServicePassword>
+	<DatabaseType>WEBLOGICDS</DatabaseType>
+	<DS-URL>t3://10.8.1.224:7003,10.8.1.224:7004,10.8.1.224:7005,10.8.1.224:7006</DS-URL>
+	<DS-JNDI>mobussdds</DS-JNDI>
+</UBN_INFORMATIOR_INFO>

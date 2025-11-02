@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hikari-xml>
+	<!-- <JDBCUrl>jdbc:oracle:thin:@172.16.59.19:1521:backoffuat</JDBCUrl>-->
+	<JDBCUrl>jdbc:oracle:thin:@localhost:1521:orcl</JDBCUrl>
+	<UserName>ZOGgBiKQG6siM1yFHw2n8w==</UserName>
+	<Password>ZOGgBiKQG6siM1yFHw2n8w==</Password>
+	<MaximumPoolSize>50</MaximumPoolSize>
+	<CachePrepStmts>true</CachePrepStmts>
+	<PrepStmtCacheSize>250</PrepStmtCacheSize>
+	<PrepStmtCacheSqlLimit>2048</PrepStmtCacheSqlLimit>
+	<UseServerPrepStmts>true</UseServerPrepStmts>
+</hikari-xml>
